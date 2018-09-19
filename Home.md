@@ -9,7 +9,7 @@ In traditional networking, the data plane and the controlling plane are built in
 
 Due to the controller’s importance in SDN networks, performance and scalability are critical metrics that researches and SDN community aim to evaluate. Some questions that arise among researchers are how many and how fast a controller can forward packets to different switches. The CBM Project aims to answer this question and build a benchmarking tool to analyze metrics like throughput, rate of data and latency in terms of RTT to benchmark any SDN controller existing in the market.
 
-This project will emphasis on next SDN Controllers:
+This project will emphasise on next SDN Controllers:
 
 1. OpenDaylight (ODL)
 2. ONOS
