@@ -3,7 +3,7 @@ CBM is built on Docker Containers, following the next architecture:
 ![HLD](https://github.com/mauriciodtdt/ctrlbnchmrk/blob/master/doc/HLD%20Architecture.png)
 
 Docker containers can be found in: https://hub.docker.com/u/mauriciodtdt/
-Or you can build your own container, there just need to run OpenFlow Protocol V1 on Port 6633
+Or you can build your own container, they just need to run OpenFlow Protocol V1 on Port 6633
 
 # Requirements:
 1. Pull Docker Containers to your host machine
