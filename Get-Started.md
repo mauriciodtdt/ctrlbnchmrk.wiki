@@ -162,6 +162,16 @@ root@mininet-node:~# mn --controller=remote,ip=10.0.1.10 --topo=linear,50
 *** Starting 50 switches
 ```
 
+Step 4: Plot results saved on /opt/ctrlbnchmrk/data folder
+
+```
+mauricio@sdnctrls:/opt/ctrlbnchmrk/ctrlbnchmrk$ sudo ./plot_links.py 
+Packets: 98
+Network Topology Time: 0:00:00.135248
+```
+
+![Network Discovery Time](https://github.com/mauriciodtdt/ctrlbnchmrk/blob/master/doc/discovery_links.png)
+
 ### 2. Asynchronous Message Processing Time - Cbench Latency
 
 ```
