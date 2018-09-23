@@ -9,7 +9,30 @@ Or you can build your own container, there just need to run OpenFlow Protocol V1
 1. Pull Docker Containers to your host machine
    Currently, CBM has been tested on Ryu
 
-2. Pull git repository on /opt
+2. Pull git repository on /opt/
+
+3. Run docker-compose.yml file to create the docker environment (Just one time)
+```
+root@sdnctrls:~$ docker-compose -f /opt/ctrlbnchmrk/docker/docker-compose.yml up --no-start
+```
+
+4. Copy /opt/ctrlbnchmrk/ into docker volume
+```
+root@sdnctrls:~$ docker volume inspect docker_shareVolume 
+[
+    {
+        "CreatedAt": "2018-09-23T14:40:53+10:00",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": **"/var/lib/docker/volumes/docker_shareVolume/_data",**
+        "Name": "docker_shareVolume",
+        "Options": null,
+        "Scope": "local"
+    }
+]
+root@sdnctrls:~$ cp /opt/ctrlbnchmrk /var/lib/docker/volumes/docker_shareVolume/_data
+``` 
+
 
 # Usage
 
