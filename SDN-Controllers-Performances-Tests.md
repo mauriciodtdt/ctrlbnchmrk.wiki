@@ -5,7 +5,7 @@ The CBM Project follows the IETF considerations about benchmarking SDN Controlle
 This project will cover next scenarios:
 
 | Category | Test Number | Test Name | Test Definition |
-|---|---|---|
+|---|---|---|---|
 |Performance | 1	| Network Topology Time	| The time taken by controller(s) to determine the complete network topology, defined as the interval starting with the first discovery message from the controller(s) at its Southbound interface, ending with all features of the static topology determined.|
 | Performance |	2 |	Asynchronous message processing time |	The time taken by controller(s) to process an asynchronous message, defined as the interval starting with an asynchronous message from a network device after the discovery of all the devices by the controller(s), ending with a response message from the controller(s) at its Southbound interface. |
 | Performance | 3 |	Asynchronous Message Processing Rate	| The number responses to asynchronous messages per second (such as new flow arrival notification message, link down, etc.) for which the controller(s) performed processing and replied with a valid and productive (non-trivial) response message.|
