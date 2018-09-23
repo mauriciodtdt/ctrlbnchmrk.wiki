@@ -3,7 +3,7 @@
 
 ## INTRODUCTION
 
-Software Defined Networks (SDN) and SDN Controllers play a key role because of their capability to manage network flows in a centralised way and provide a global view of the entire network; making easier network administration tasks in a world where IoT, 4g and 5G keep adding devices to the biggest network - The Internet. 
+Controllers play a key role within the SDN paradigm due to their capability to manage network flows in a centralised way and provide a global view of the entire network; making easier network administration tasks in a world where IoT, 4g and 5G keep adding devices to the biggest network - The Internet. 
 
 In traditional networking, the data plane and the controlling plane are built into the hardware. The data plane is the physical part in charge of connect network devices and forward traffic according to some rules committed by the control plane. SDN paradigm takes the control plane out of the hardware device and establishes a different entity in charge to manage and monitor network behaviour. With this approach, networks become more versatile, and new features could be added by network designers and administrator using northbound APIs and southbound APIs, which managed the SDN controller (Control Plane) and the switches (Data Plane) respectively.
 
